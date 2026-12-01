@@ -21,7 +21,7 @@ class LessonInline(admin.StackedInline):
 # Register your models here.
 class QuestionAdmin(admin.ModelAdmin):
     inlines = [ChoiceInline]
-    list_display = ['content']
+    list_display = ['question_text']
 
 
 class CourseAdmin(admin.ModelAdmin):
