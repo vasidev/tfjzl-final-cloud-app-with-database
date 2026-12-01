@@ -132,4 +132,4 @@ class Submission(models.Model):
    choices = models.ManyToManyField(Choice)
 
    def __str__(self):
-        return "Submission"
+        return f"Submission #{self.id}"
